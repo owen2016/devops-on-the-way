@@ -1,0 +1,26 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#16213e"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg3)" rx="12"/>
+  <g transform="translate(100, 50)">
+    <!-- 外圆环 -->
+    <circle cx="100" cy="100" r="90" fill="none" stroke="#333" stroke-width="12"/>
+    <circle cx="100" cy="100" r="90" fill="none" stroke="#FF6600" stroke-width="12" stroke-dasharray="400" stroke-dashoffset="100" stroke-linecap="round"/>
+
+    <!-- 内圆环 -->
+    <circle cx="100" cy="100" r="65" fill="none" stroke="#333" stroke-width="8"/>
+    <circle cx="100" cy="100" r="65" fill="none" stroke="#4CAF50" stroke-width="8" stroke-dasharray="300" stroke-dashoffset="80" stroke-linecap="round"/>
+
+    <!-- 中心 -->
+    <circle cx="100" cy="100" r="35" fill="#FF6600"/>
+    <text x="100" y="108" text-anchor="middle" fill="white" font-size="16" font-weight="bold">75%</text>
+
+    <!-- Labels -->
+    <text x="100" y="235" text-anchor="middle" fill="#FF6600" font-size="20" font-weight="bold">监控与告警</text>
+    <text x="100" y="255" text-anchor="middle" fill="#888" font-size="11">System Monitoring</text>
+  </g>
+</svg>
