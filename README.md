@@ -96,3 +96,18 @@ npm run docs:preview
 ## 许可证
 
 MIT License
+
+---
+
+## 项目生成说明
+
+本项目由 **Claude Code** 使用 `vitepress-devops-theme` 技能自动生成。
+
+**生成日期**: 2026-03-06
+
+**技能配置**:
+- 项目类型: VitePress 静态网站
+- 主题: DevOps 在路上
+- 颜色方案: 深蓝 `#002244` + 亮橙 `#FF6600`
+
+如需重新生成或修改项目，可以使用相同的技能配置。
